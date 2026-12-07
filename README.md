@@ -20,22 +20,24 @@ Custom Exception Handling: Dedicated exceptions (InvalidStudentException.java, I
 
 📂 Project Structure
 
+## 📁 Project Structure
+
+```text
 StudentManagementSystems/
-├── .settings/                         # Eclipse IDE configuration files
-├── bin/                               # Compiled Java bytecode (.class files)
 ├── src/
 │   └── com/
 │       └── sms/
-│           ├── Course.java                  # Model class representing a Course
-│           ├── InvalidCourseException.java  # Custom exception for course-related errors
-│           ├── InvalidStudentException.java # Custom exception for student-related errors
-│           ├── Result.java                  # Model class representing Student Results/Grades
-│           ├── Student.java                 # Model class representing a Student
-│           ├── StudentService.java          # Service class containing core business logic
-│           └── Test.java                    # Main entry point to run and test the application
-├── .classpath                         # Eclipse classpath configuration
-└── .project                           # Eclipse project descriptor
-
+│           ├── Course.java                  # Course entity/model class
+│           ├── InvalidCourseException.java  # Custom exception for invalid course operations
+│           ├── InvalidStudentException.java # Custom exception for invalid student operations
+│           ├── Result.java                  # Student result/grade model class
+│           ├── Student.java                 # Student entity/model class
+│           ├── StudentService.java          # Core business logic and management operations
+│           └── Test.java                    # Main entry point / test runner
+├── bin/                                     # Compiled Java bytecode (.class files)
+├── .settings/                               # Eclipse IDE configuration files
+├── .classpath                               # Eclipse project classpath configuration
+└── .project                                 # Eclipse project metadata
 
 🛠️ Prerequisites
 
